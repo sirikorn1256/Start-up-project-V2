@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OMG.MATCHA</title>
+  <link rel="shortcut icon" href="iconomg.png" type="image/x-icon">
+  <link rel="stylesheet" href="styless.css"/>
+
+  <style>
+    
+    body.contact-page { background:#f1fff4; color:#263a29; }
+    .contact-wrap { width:92%; max-width:1200px; margin:28px auto 60px; }
+    .contact-topbar { display:grid; grid-template-columns:auto 1fr; gap:16px; align-items:center; margin-bottom:18px; }
+    .contact-title { font-weight:800; color:#3A5A40; letter-spacing:.5px; font-size:2.2rem; margin:0; }
+    .contact-sub { opacity:.9; margin:0; }
+    .contact-grid { display:grid; grid-template-columns:1.15fr .85fr; gap:26px; }
+
+    .contact-card, .contact-panel{
+      background:#fff; border:1px solid #dbe7d7; border-radius:14px; padding:18px;
+      box-shadow:0 6px 10px rgba(0,0,0,.06);
+    }
+    .contact-card h3{ margin:6px 0 8px; color:#2e5c39; }
+
+    .contact-item{ display:flex; align-items:flex-start; gap:12px; padding:12px; border:1px solid #e7f0e5; border-radius:12px; }
+    .contact-item + .contact-item{ margin-top:12px; }
+    .contact-item .icon{
+      width:42px; height:42px; border-radius:10px; display:grid; place-items:center;
+      background:#eaf7f0; color:#2e5c39; font-size:20px; border:1px solid #d7eadf; flex:0 0 42px;
+    }
+    .contact-item a{ color:#1f2b16; text-decoration:none; font-weight:600; }
+    .contact-item a:hover{ text-decoration:underline; }
+
+    .form-grid{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    .form-grid .full{ grid-column:1 / -1; }
+    .input{ width:100%; padding:12px 14px; border:1px solid #dbe7d7; border-radius:10px; background:#fbfffc; font:inherit; }
+    .input:focus{ outline:2px solid #bfe0c8; border-color:#bfe0c8; }
+    .btn{ display:inline-block; padding:12px 18px; border-radius:12px; text-decoration:none; font-weight:700; background:#4e8f76; color:#fff; border:2px solid transparent; cursor:pointer; }
+    .hint{ font-size:12px; opacity:.7; }
+
+    .map{ width:100%; height:260px; border:1px solid #dbe7d7; border-radius:12px; overflow:hidden; background:#eaf7f0; }
+
+    .team{ margin-top:28px; }
+    .team h2{ margin:0 0 10px; color:#2e5c39; }
+    .members-grid{ display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:18px; }
+    .member{
+      background:#fff; border:1px solid #dbe7d7; border-radius:14px; padding:14px; box-shadow:0 6px 10px rgba(0,0,0,.05);
+      display:grid; grid-template-columns:auto 1fr; gap:12px; align-items:center;
+    }
+    .avatar{ width:72px; height:72px; border-radius:12px; object-fit:cover; border:3px solid #cfe4ba; }
+    .member h3{ margin:0 0 4px; font-size:1rem; color:#2e5c39; }
+    .member .meta{ font-size:.9rem; }
+    .member .meta a{ color:#1f2b16; text-decoration:none; font-weight:600; }
+    .member .meta a:hover{ text-decoration:underline; }
+
+    @media (max-width:980px){ .contact-grid{ grid-template-columns:1fr; } }
+    @media (max-width:860px){
+      .contact-topbar{ grid-template-columns:1fr; }
+      .contact-title{ margin-bottom:6px; }
+      .members-grid{ grid-template-columns:repeat(2, minmax(0,1fr)); }
+    }
+    @media (max-width:540px){ .members-grid{ grid-template-columns:1fr; } }
+
+    .ig-row{ display:flex; flex-wrap:wrap; gap:10px; margin-top:10px; }
+    .ig-card{
+      width:120px; background:#fff; border:1px solid #dbe7d7; border-radius:12px;
+      text-decoration:none; color:#1f2b16; font-weight:600; text-align:center;
+      padding:10px 10px 12px; display:flex; flex-direction:column; align-items:center;
+      transition:background .2s ease, transform .12s ease;
+    }
+    .ig-card:hover{ background:#f7fff9; transform:translateY(-2px); }
+    .ig-card img{
+      width:72px; height:72px; border-radius:10px; object-fit:cover;
+      display:block; margin-bottom:8px; border:1px solid #e7f0e5;
+    }
+    .ig-card span{ display:block; font-size:14px; }
+  </style>
+</head>
+<body class="contact-page">
+
+  <nav class="navbar">
+    <div class="nav-wrap">
+      <div class="logo">OMG.MATCHA</div><div class="spacer"></div>
+      <input type="checkbox" id="menu-toggle"><label class="menu-btn" for="menu-toggle">☰</label>
+      <div class="nav-links">
+       <a href="index.html">HOME</a>
+        <a href="features.html">FEATURES</a>
+        <a href="review.html">REVIEW</a>
+        <a href="menu.html">MENU</a>
+        <a href="contact.html">CONTACT</a>
+        <a class="active" href="about.html">ABOUT</a>
+      </div>
+    </div>
+  </nav>
+
+ <section class="contact-wrap">
+  <div class="contact-topbar">
+    <h1 class="contact-title">ช่องทางการติดต่อ</h1>
+    <br>
+    <p class="contact-sub">ติดต่อทีม OMG.MATCHA ได้ทุกช่องทาง — ตอบเร็ว สุภาพ และพร้อมช่วยเหลือเสมอนะจ๊ะ</p>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-card">
+      <h3>ติดต่อโดยตรง</h3>
+
+      <div class="contact-item">
+        <div class="icon">✉️</div>
+        <div>
+          <div><strong>Email</strong></div>
+          <div><a href="mailto:omg.matcha@gmail.com">omg.matcha@gmail.com</a></div>
+          <div class="hint">สำหรับคำถามทั่วไป/สั่งซื้อ</div>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="icon">📞</div>
+        <div>
+          <div><strong>โทรศัพท์</strong></div>
+          <div><a href="tel:+66999999999">099-999-9999</a></div>
+          <div class="hint">เวลาให้บริการ 09:00–18:00 น. (จันทร์–ศุกร์)</div>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="icon">🧾</div>
+        <div>
+          <div><strong>ฝ่ายขาย (Ms. Catherine)</strong></div>
+          <div>อีเมล: <a href="mailto:omg.matcha@gmail.com">omg.matcha@gmail.com</a></div>
+          <div class="hint">สั่งลอตใหญ่/ร้านค้า/คาเฟ่</div>
+        </div>
+      </div>
+
+       <h3 style="margin-top:16px">โซเชียลมีเดีย</h3>
+        <div class="ig-row">
+          <a class="ig-card" href="https://www.instagram.com/bralee_palm" target="_blank" rel="noopener" aria-label="Instagram @bralee_palm">
+            <img src="pal.jpg" alt="บราลี">
+            <span>IG:บราลี</span>
+          </a>
+
+          <a class="ig-card" href="https://www.instagram.com/my.mooxlig_th?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener" aria-label="Instagram เจษฎากร">
+            <img src="phoom.jpg" alt="เจษฎากร">
+            <span>IG:เจษฎากร</span>
+          </a>
+
+          <a class="ig-card" href="https://www.instagram.com/18npk.q?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener" aria-label="Instagram นพกร">
+            <img src="gy.jpg" alt="นพกร">
+            <span>IG:นพกร</span>
+          </a>
+
+          <a class="ig-card" href="#" target="_blank" rel="noopener" aria-label="Instagram สิริกร">
+            <img src="korn.jpg" alt="สิริกร">
+            <span>IG:สิริกร</span>
+          </a>
+
+          <a class="ig-card" href="https://www.instagram.com/kla_kachane?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener" aria-label="Instagram ปภังกร">
+            <img src="kla.jpg" alt="ปภังกร">
+            <span>IG:ปภังกร</span>
+          </a>
+        </div>
+      </div>
+<section class="team">
+  <h2>ทีมของเรา</h2>
+
+  <div class="members-grid">
+    <div class="member" data-order="01">
+      <img class="avatar" src="phoom.jpg" alt="เจษฎากร ยศทิพย์บุญย์">
+      <div>
+        <h3>เจษฎากร ยศทิพย์บุญย์</h3>
+        <div class="meta tiny">
+          รหัส: 6752101060 • อีเมล:
+          <a href="mailto:punnaphatsorn.1986@gmail.com">punnaphatsorn.1986@gmail.com</a><br>
+          <a href="https://punnaphatsorn1986-ship-it.github.io/MYRESUME1/" target="_blank" rel="noopener">Github</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="member" data-order="02">
+      <img class="avatar" src="korn.jpg" alt="สิริกร เนียมชมภู">
+      <div>
+        <h3>สิริกร เนียมชมภู</h3>
+        <div class="meta tiny">
+          รหัส: 6752101061 • อีเมล:
+          <a href="mailto:o4948840@gmail.com">o4948840@gmail.com</a><br>
+          <a href="https://sirikorn1256.github.io/My-Resume/" target="_blank" rel="noopener">Github</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="member" data-order="03">
+      <img class="avatar" src="kla.jpg" alt="ปภังกร คะชนนท์">
+      <div>
+        <h3>ปภังกร คะชนนท์</h3>
+        <div class="meta tiny">
+          รหัส: 6752100136 อีเมล:
+          <a href="mailto:papangkorn861@gmail.com">papangkorn861@gmail.com</a><br>
+          <a href="https://papangkorn861.github.io/MyResume/" target="_blank" rel="noopener">Github</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="member" data-order="04">
+      <img class="avatar" src="pal.jpg" alt="บราลี สะวะริ">
+      <div>
+        <h3>บราลี สะวะริ</h3>
+        <div class="meta tiny">
+          รหัส: 6752100926 • อีเมล:
+          <a href="mailto:Palmbralee2811@gmail.com">Palmbralee2811@gmail.com</a><br>
+          <a href="https://palmbralee2811-gif.github.io/Myresume/?classId=c900afa6-9292-451f-808b-7d7bc7059c46&assignmentId=aa734c41-152d-420c-a835-d47498c36a4e&submissionId=fa7ed545-6803-9939-8e8f-3a13c453e9a2" target="_blank" rel="noopener">Github</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="member" data-order="05">
+      <img class="avatar" src="gy.jpg" alt="นพกร รอบคอบ">
+      <div>
+        <h3>นพกร รอบคอบ</h3>
+        <div class="meta tiny">
+          รหัส: 6752101078 • อีเมล:
+          <a href="mailto:ponebphakorn342@gmail.com">ponebphakorn342@gmail.com</a><br>
+          <a href="https://nopphakorn342.github.io/Myresume/" target="_blank" rel="noopener">Github</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .team{ margin-top:28px; }
+  .members-grid{
+    display:grid;
+    gap:18px;
+    grid-template-columns:repeat(auto-fit, minmax(320px, 1fr));
+    align-items:start;
+  }
+  .member{
+    background:#fff; border:1px solid #dbe7d7; border-radius:14px; padding:14px;
+    box-shadow:0 6px 10px rgba(0,0,0,.05);
+    display:grid; grid-template-columns:auto 1fr; gap:12px; align-items:center;
+  }
+  .member .avatar{ width:72px; height:72px; border-radius:12px; object-fit:cover; border:3px solid #cfe4ba; }
+  .member h3{ margin:0 0 4px; font-size:1rem; color:#2e5c39; }
+  .member .meta{ font-size:.9rem; }
+  .member .meta a{ color:#1f2b16; font-weight:600; text-decoration:none; }
+  .member .meta a:hover{ text-decoration:underline; }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const grid = document.querySelector('.members-grid');
+    if(!grid) return;
+    const cards = Array.from(grid.children);
+    cards.sort((a,b) => (a.dataset.order||'').localeCompare(b.dataset.order||''));
+    cards.forEach(c => grid.appendChild(c));
+  });
+</script>
+
+    </div>
+
+    <div class="contact-panel">
+      <h3>แบบฟอร์มติดต่อ</h3>
+      <form action="#" method="post">
+        <div class="form-grid">
+          <div>
+            <label>ชื่อ–นามสกุล<br>
+              <input class="input" type="text" name="name" placeholder="ชื่อ–นามสกุล" required>
+            </label>
+          </div>
+          <div>
+            <label>อีเมล<br>
+              <input class="input" type="email" name="email" placeholder="nuna@gmail.com" required>
+            </label>
+          </div>
+          <div class="full">
+            <label>หัวข้อ<br>
+              <input class="input" type="text" name="subject" placeholder="สอบถามราคา/สั่งซื้อแบบลอต (Cafe Pack)">
+            </label>
+          </div>
+          <div class="full">
+            <label>ข้อความ<br>
+              <textarea class="input" name="message" rows="5" placeholder="สนใจสั่งซื้อ ติดต่อได้เลยค่ะ"></textarea>
+            </label>
+          </div>
+        </div>
+        <div style="margin-top:12px; display:flex; gap:10px; align-items:center;">
+          <button class="btn" type="submit">ส่งข้อความ</button>
+          <span class="hint"></span>
+        </div>
+      </form>
+
+      <h3 style="margin-top:18px">แผนที่ (ตัวอย่าง)</h3>
+      <div class="map">
+        <iframe
+          title="Map placeholder"
+          width="100%" height="100%" style="border:0"
+          loading="lazy" allowfullscreen
+          src="https://www.openstreetmap.org/export/embed.html?bbox=100.50%2C13.70%2C100.60%2C13.80&layer=mapnik&marker=13.75%2C100.55">
+        </iframe>
+      </div>
+
+      
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</section>

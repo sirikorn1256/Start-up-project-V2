@@ -1,0 +1,109 @@
+/* ========== Variables & Base ========== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Noto+Sans+Thai:wght@300;400;600&display=swap');
+
+:root{
+  --matcha-dark:#3A5A40;
+  --matcha-medium:#588157;
+  --matcha-light:#A3B18A;
+  --bg-cream:#fff6ec;
+  --bg-light:#F4F6F3;
+  --text-dark:#263a29;
+  --text-light:#ffffff;
+  --border:#DADED7;
+  --accent:#4e8f76;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; color:var(--text-dark); background:var(--bg-cream);
+  font-family:"Poppins","Noto Sans Thai",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  line-height:1.65;
+}
+
+/* ========== Navbar (shared) ========== */
+.navbar{
+  position:sticky; top:0; z-index:999;
+  background:linear-gradient(90deg,#d6e6c3,#c4d89c);
+  border-bottom:2px solid #c5b47f;
+  box-shadow:0 8px 24px rgba(0,0,0,.06);
+  padding:14px 20px;
+}
+.nav-wrap{max-width:1100px; margin:0 auto; display:flex; align-items:center; gap:16px}
+.logo{font-weight:700; font-style:italic; letter-spacing:.4px; color:#1f2b16}
+.spacer{flex:1}
+.nav-links{display:flex; gap:18px; align-items:center; flex-wrap:wrap}
+.nav-links a{
+  text-decoration:none; color:#1f2b16; font-weight:600; padding:8px 10px; border-radius:10px
+}
+.nav-links a:hover{background:rgba(255,255,255,.55)}
+.nav-links a.active{background:#ffffff;border:1px solid var(--border)}
+#menu-toggle{display:none}
+.menu-btn{display:none; font-size:26px; cursor:pointer; user-select:none}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  .nav-links{display:none; flex-direction:column; align-items:flex-start; background:#e9f2da; padding:14px; border-radius:12px}
+  #menu-toggle:checked + .menu-btn + .nav-links{display:flex}
+}
+
+/* ========== Containers & Sections ========== */
+.container{max-width:1100px; margin:0 auto; padding:54px 20px}
+.section h1,.section h2{margin:0 0 10px}
+.lead{opacity:.95; margin:0 0 26px}
+
+/* Cards & grids */
+.card{
+  background:var(--bg-light); border:1px solid var(--border); border-radius:16px; padding:20px;
+  box-shadow:0 8px 18px rgba(0,0,0,.04)
+}
+.grid-3{display:grid; gap:18px; grid-template-columns:repeat(3,1fr)}
+.grid-2{display:grid; gap:18px; grid-template-columns:1fr 1fr}
+@media (max-width:920px){ .grid-3{grid-template-columns:1fr 1fr} }
+@media (max-width:600px){ .grid-3,.grid-2{grid-template-columns:1fr} }
+
+.tag{display:inline-block; font-size:12px; padding:4px 10px; border-radius:999px; background:#d9f0e3; color:#184f37; margin-bottom:8px}
+
+/* Buttons */
+.btn{
+  display:inline-block; padding:12px 18px; border-radius:12px; text-decoration:none; font-weight:700;
+  background:var(--accent); color:var(--text-light); border:2px solid transparent
+}
+.btn.outline{background:transparent; color:var(--matcha-dark); border-color:var(--matcha-dark)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(180deg,#cfe4ba 0%, #eaf4dd 45%, var(--bg-cream) 100%);
+  border-bottom-left-radius:28px; border-bottom-right-radius:28px;
+}
+.hero-inner{display:grid; grid-template-columns:1.1fr .9fr; gap:28px; align-items:center}
+.hero h1{margin:0 0 10px; font-size:40px}
+.hero p{margin:0 0 20px; font-size:18px}
+.hero-img{
+  width:100%; aspect-ratio:4/3; border-radius:18px; object-fit:cover; border:4px solid var(--border);
+  box-shadow:0 10px 28px rgba(0,0,0,.08)
+}
+@media (max-width:920px){ .hero-inner{grid-template-columns:1fr} .hero h1{font-size:34px} }
+
+/* Testimonials */
+.avatar{display:flex; align-items:center; gap:12px; margin-top:10px}
+.avatar img{width:40px; height:40px; border-radius:50%; object-fit:cover; border:2px solid #cfe4ba}
+.card p.italic{font-style:italic}
+
+/* Pricing */
+.price{background:#fff; border:2px solid #cfe4ba; border-radius:18px; padding:22px; text-align:center}
+.price h3{margin:6px 0}
+.money{font-size:34px; font-weight:800; color:var(--matcha-dark)}
+
+/* Social + Footer */
+.social{display:flex; gap:14px; flex-wrap:wrap}
+.social a{
+  display:inline-block; padding:8px 12px; border-radius:10px; background:#ffffff; border:1px solid var(--border);
+  text-decoration:none; color:#1f2b16; font-weight:600
+}
+footer{
+  background:#eef4e7; border-top:2px solid var(--border); margin-top:40px
+}
+.foot{
+  max-width:1100px; margin:0 auto; padding:22px 20px; display:grid; gap:10px
+}
+.tiny{font-size:12px; opacity:.7}
